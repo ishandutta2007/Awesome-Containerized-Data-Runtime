@@ -42,25 +42,18 @@ These are popular commercial / managed containerized data and compute platforms:
 
 
 
-- **[Databricks Container Services](https://www.databricks.com/)** — Managed container runtime for custom environments on Databricks clusters (Spark + AI workloads).
-
-- **[Docker Hub](https://hub.docker.com/)** — Leading public container registry and related developer services.
-
-- **[Amazon ECS](https://aws.amazon.com/ecs/)** — AWS Elastic Container Service for running containerized applications and data jobs.
-
-- **[Google Cloud Run](https://cloud.google.com/run)** — Fully managed serverless containers with scale-to-zero.
-
-- **[Modal](https://modal.com/)** — Serverless Python/GPU platform optimized for data, ML, and AI workloads.
-
-- **[Anyscale](https://www.anyscale.com/)** — Managed Ray platform for distributed Python and AI applications.
-
-- **[Red Hat OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift)** — Enterprise Kubernetes platform with strong data and AI integrations.
-
-- **[Chainguard](https://www.chainguard.dev/)** — Hardened, minimal, continuously rebuilt container images with strong supply-chain security.
-
-- **[Spectro Cloud](https://www.spectrocloud.com/)** — Multi-cluster Kubernetes management platform (Palette) with declarative stacks.
-
-- **Managed Kubernetes offerings** (EKS, GKE, AKS, etc.) — Cloud-provider hosted control planes commonly used as the foundation for containerized data runtimes.
+| Platform | Description | Pricing (Starting Tier) | Free Tier Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Amazon ECS](https://aws.amazon.com/ecs/)** | AWS Elastic Container Service for running containerized applications and data jobs. | Fargate: ~$0.04048/vCPU-hr + ~$0.004445/GB-hr (Linux/x86, us-east-1); EC2 launch type: pay for underlying EC2 instances. | **No Fargate free tier**; 20 GB ephemeral storage/task included. General AWS Free Tier offers 750 hrs/mo of `t2.micro`/`t3.micro` EC2 for 12 months. | ~$184B annualized revenue run rate (AWS) |
+| **[Google Cloud Run](https://cloud.google.com/run)** | Fully managed serverless containers with scale-to-zero. | ~$0.000018/vCPU-sec (~$0.065/vCPU-hr) + ~$0.000002/GiB-sec (~$0.0072/GiB-hr) beyond free tier. | **Always-free monthly:** 180,000 vCPU-sec, 360,000 GiB-sec, and 2M requests (request-based); or 240,000 vCPU-sec and 450,000 GiB-sec (instance-based). | ~$58B+ annualized revenue run rate (Google Cloud) |
+| **Managed Kubernetes offerings (EKS, GKE, AKS)** | Cloud-provider hosted control planes commonly used as the foundation for containerized data runtimes. | **EKS / GKE:** $0.10/cluster/hr (~$73/mo) + worker nodes.<br>**AKS:** $0.10/cluster/hr (Standard) + worker nodes. | **EKS:** No free tier.<br>**GKE:** $74.40/mo credit (covers 1 zonal/Autopilot cluster).<br>**AKS:** Free tier ($0/hr control plane, up to ~1,000 nodes, no financial SLA). | $58B–$184B+ cloud revenue (AWS / Google / Microsoft) |
+| **[Databricks Container Services](https://www.databricks.com/)** | Managed container runtime for custom environments on Databricks clusters (Spark + AI workloads). | Starts at ~$0.07/DBU (AI/ML), ~$0.15/DBU (Data Engineering/Jobs), ~$0.22/DBU (SQL) + cloud VM costs. | **14-day free trial** with ~$400 in platform credits (underlying cloud VM/storage costs still apply). | $190B valuation ($7B+ ARR) |
+| **[Red Hat OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift)** | Enterprise Kubernetes platform with strong data and AI integrations. | ROSA / Managed: starts at ~$0.171/hr per 4 vCPUs (~$0.076/hr 3-yr reserved) + cloud infra fees. | **60-day free trial** (up to 40 vCPUs, 1 cluster; requires own AWS/GCP account for infra) + free Developer Sandbox. | $34B acquisition by IBM (multi-billion ARR) |
+| **[Modal](https://modal.com/)** | Serverless Python/GPU platform optimized for data, ML, and AI workloads. | Starter: $0/mo base + per-second CPU/memory/GPU billing; Team: starts at $250/mo + compute. | **Always-free Starter:** $30/month in free compute credits (resets monthly), up to 3 workspace seats. | $15.75B valuation ($1B+ ARR) |
+| **[Chainguard](https://www.chainguard.dev/)** | Hardened, minimal, continuously rebuilt container images with strong supply-chain security. | Team: $500/mo; Containers Catalog: starts at ~$19,000/yr. | **Always-free Starter:** Up to 5 container images per org, up to 100 GB/mo private downloads (excludes CVE SLAs & FIPS). | $3.5B valuation ($100M+ ARR) |
+| **[Docker Hub](https://hub.docker.com/)** | Leading public container registry and related developer services. | Pro: $9/user/mo (annual) or $11/mo; Team: $15/user/mo (annual); Business: $24/user/mo. | **Always-free Personal:** 200 pulls/6 hrs (authenticated; 100 pulls/6 hrs unauthenticated); commercial use limited to <250 employees & <$10M revenue. | ~$2.1B+ valuation |
+| **[Anyscale](https://www.anyscale.com/)** | Managed Ray platform for distributed Python and AI applications. | Usage-based & committed-use enterprise contracts (Hosted or BYOC). | **Free trial:** $100 in free starting credits for new accounts (no ongoing free tier once exhausted). | ~$1.65B acquisition valuation ($100M ARR) |
+| **[Spectro Cloud](https://www.spectrocloud.com/)** | Multi-cluster Kubernetes management platform (Palette) with declarative stacks. | Quote-based: billed per kilocore-hour (cloud/VM), per managed node (edge/bare metal), or per GPU (PaletteAI). | **30-day free trial** with full features (after 30 days, clusters keep running but management/scaling is locked). | $1B+ valuation ($10M–$50M est. ARR) |
 
 
 
