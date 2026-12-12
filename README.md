@@ -1,46 +1,46 @@
-# Awesome-Containerized-Data-Runtime
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Containerized Data Runtime - Curated Open-Source and SaaS Platforms for Data, Analytics, and AI in Containers" width="100%" />
+</p>
 
-# Awesome Containerized Data Runtime 🌟
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Containerized-Data-Runtime/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Containerized-Data-Runtime?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Containerized-Data-Runtime/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Containerized-Data-Runtime?style=flat-square&color=blue" alt="GitHub Forks" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Containerized Data Runtime
 
+> **Top Containerized Data Runtime Platforms (Open-Source & SaaS)**  
+> A curated, SEO-indexed directory of the best **containerized data platforms, Kubernetes data runtimes, serverless GPU/AI compute engines, and MLOps infrastructure** — with a strong focus on **open-source** and self-hostable solutions. 🌟
 
-> **Top Containerized Data Runtime (Opensource)**  
+Modern data engineering and AI teams increasingly run **Apache Spark, Ray, distributed ML training, LLM inference, and serverless data pipelines** inside containers. Commercial SaaS offerings such as **Databricks Container Services, Modal, Anyscale, Amazon ECS, Google Cloud Run, and Chainguard** provide managed experiences, while a rich open-source ecosystem (**Kubernetes, Ray + KubeRay, Spark Operator, KServe, BentoML, Airflow, MinIO, Iceberg**) lets you build portable, vendor-neutral runtimes under your own control.
 
-> A curated list of the best platforms and tools for running data, analytics, and AI workloads in containers — with a strong focus on **open-source** and self-hostable solutions.  
+---
 
-> 🌟 **Star if you like it!** 🌟
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [💡 Architecture Recipes](#-architecture-recipes)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
+---
 
-Modern data platforms increasingly run Spark, Ray, ML training, inference, and serverless data jobs inside containers. Commercial offerings such as Databricks Container Services, Modal, Anyscale, Amazon ECS, Google Cloud Run, and Chainguard provide polished managed experiences, while a rich open-source ecosystem (Kubernetes, Ray + KubeRay, Spark Operator, KServe, BentoML, Stackable, and more) lets you build equivalent or more flexible runtimes under your own control.
+## 📊 Sector Overview & Market Dynamics
 
+The global containerized data, cloud-native analytics, and AI runtime market is estimated at **$45B–$65B+ annually** (spanning container orchestration, serverless compute, managed Kubernetes, and cloud data/AI platforms) and is growing rapidly with enterprise GenAI adoption. The sector is **moderately concentrated at the infrastructure layer**—dominated by hyperscalers (AWS, Google Cloud, Microsoft Azure) and major data/AI platforms (Databricks)—while remaining **highly fragmented at the developer, serverless GPU, and specialized MLOps runtime layers** (Modal, Anyscale, Chainguard, Spectro Cloud).
 
+---
 
-This list prioritizes **open-source GitHub projects and self-hostable tools** while keeping SaaS/hosted platforms clearly separated.
+## ☁️ SaaS / Hosted Platforms
 
-
-
-## Table of Contents
-
-
-
-- [SaaS / Hosted Platforms](#saas--hosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS / Hosted Platforms
-
-
-
-These are popular commercial / managed containerized data and compute platforms:
-
-
+Commercial and managed containerized data, analytics, and AI compute platforms, **sorted by company size (revenue / valuation, descending)**:
 
 | Platform | Description | Pricing (Starting Tier) | Free Tier Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,190 +55,131 @@ These are popular commercial / managed containerized data and compute platforms:
 | **[Anyscale](https://www.anyscale.com/)** | Managed Ray platform for distributed Python and AI applications. | Usage-based & committed-use enterprise contracts (Hosted or BYOC). | **Free trial:** $100 in free starting credits for new accounts (no ongoing free tier once exhausted). | ~$1.65B acquisition valuation ($100M ARR) |
 | **[Spectro Cloud](https://www.spectrocloud.com/)** | Multi-cluster Kubernetes management platform (Palette) with declarative stacks. | Quote-based: billed per kilocore-hour (cloud/VM), per managed node (edge/bare metal), or per GPU (PaletteAI). | **30-day free trial** with full features (after 30 days, clusters keep running but management/scaling is locked). | $1B+ valuation ($10M–$50M est. ARR) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Open-source building blocks for containerized data, analytics, and AI runtimes — **sorted by GitHub stars (descending)**:
 
+- **[kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)** [![GitHub stars](https://img.shields.io/github/stars/kubernetes/kubernetes?style=social&color=white)](https://github.com/kubernetes/kubernetes/stargazers)  
+  The de-facto open-source container orchestrator and foundation for modern containerized data platforms.
 
+- **[minio/minio](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
+  High-performance, S3-compatible open-source object storage widely paired with containerized Spark, Trino, and AI/ML pipelines.
 
-Open-source alternatives and building blocks for containerized data, analytics, and AI runtimes. These give you full control and portability.
+- **[apache/airflow](https://github.com/apache/airflow)** [![GitHub stars](https://img.shields.io/github/stars/apache/airflow?style=social&color=white)](https://github.com/apache/airflow/stargazers)  
+  Leading open-source workflow orchestrator with native `KubernetesExecutor` and `KubernetesPodOperator` support.
 
+- **[apache/spark](https://github.com/apache/spark)** [![GitHub stars](https://img.shields.io/github/stars/apache/spark?style=social&color=white)](https://github.com/apache/spark/stargazers)  
+  Unified distributed data processing engine with native Kubernetes scheduler support.
 
+- **[ray-project/ray](https://github.com/ray-project/ray)** [![GitHub stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
+  Unified framework for scaling AI, distributed Python, reinforcement learning, and data workloads.
 
-### Core Container Orchestration & Runtimes
+- **[firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker)** [![GitHub stars](https://img.shields.io/github/stars/firecracker-microvm/firecracker?style=social&color=white)](https://github.com/firecracker-microvm/firecracker/stargazers)  
+  Secure, fast microVM virtualization technology powering modern serverless and sandbox container runtimes.
 
+- **[mlflow/mlflow](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
+  Open-source platform for managing the end-to-end machine learning lifecycle, experiment tracking, and containerized model deployment.
 
+- **[apache/flink](https://github.com/apache/flink)** [![GitHub stars](https://img.shields.io/github/stars/apache/flink?style=social&color=white)](https://github.com/apache/flink/stargazers)  
+  Stateful stream and batch data processing engine with native Kubernetes integration.
 
-- **[kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)**  
+- **[PrefectHQ/prefect](https://github.com/PrefectHQ/prefect)** [![GitHub stars](https://img.shields.io/github/stars/PrefectHQ/prefect?style=social&color=white)](https://github.com/PrefectHQ/prefect/stargazers)  
+  Modern Pythonic workflow orchestration engine with first-class Docker and Kubernetes workers.
 
-  The de-facto open-source container orchestrator. Foundation for almost every modern containerized data platform.
+- **[GoogleContainerTools/distroless](https://github.com/GoogleContainerTools/distroless)** [![GitHub stars](https://img.shields.io/github/stars/GoogleContainerTools/distroless?style=social&color=white)](https://github.com/GoogleContainerTools/distroless/stargazers)  
+  Minimal, language-focused container base images with a dramatically reduced attack surface.
 
+- **[containerd/containerd](https://github.com/containerd/containerd)** [![GitHub stars](https://img.shields.io/github/stars/containerd/containerd?style=social&color=white)](https://github.com/containerd/containerd/stargazers)  
+  Industry-standard, CNCF-graduated container runtime used by Kubernetes.
 
+- **[argoproj/argo-workflows](https://github.com/argoproj/argo-workflows)** [![GitHub stars](https://img.shields.io/github/stars/argoproj/argo-workflows?style=social&color=white)](https://github.com/argoproj/argo-workflows/stargazers)  
+  Container-native workflow engine for orchestrating parallel data and ML jobs on Kubernetes.
 
-- **[containerd/containerd](https://github.com/containerd/containerd)** & **[cri-o/cri-o](https://github.com/cri-o/cri-o)**  
+- **[dagster-io/dagster](https://github.com/dagster-io/dagster)** [![GitHub stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers)  
+  Asset-oriented data orchestrator with native Kubernetes and Docker run launchers.
 
-  Industry-standard container runtimes used by Kubernetes.
+- **[kubeflow/kubeflow](https://github.com/kubeflow/kubeflow)** [![GitHub stars](https://img.shields.io/github/stars/kubeflow/kubeflow?style=social&color=white)](https://github.com/kubeflow/kubeflow/stargazers)  
+  Comprehensive machine learning toolkit for Kubernetes covering pipelines, notebooks, and distributed training.
 
+- **[trinodb/trino](https://github.com/trinodb/trino)** [![GitHub stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
+  Fast distributed SQL query engine for big data analytics, commonly deployed on Kubernetes.
 
+- **[triton-inference-server/server](https://github.com/triton-inference-server/server)** [![GitHub stars](https://img.shields.io/github/stars/triton-inference-server/server?style=social&color=white)](https://github.com/triton-inference-server/server/stargazers)  
+  NVIDIA Triton high-performance inference server supporting multi-framework models, dynamic batching, and GPU optimization.
 
-- **[okd-project/okd](https://github.com/okd-project/okd)** (OKD)  
+- **[apache/iceberg](https://github.com/apache/iceberg)** [![GitHub stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers)  
+  Open table format for huge analytic datasets, widely used with containerized Spark, Trino, and Flink.
 
-  Community distribution of OpenShift — the closest open-source counterpart to commercial OpenShift.
+- **[delta-io/delta](https://github.com/delta-io/delta)** [![GitHub stars](https://img.shields.io/github/stars/delta-io/delta?style=social&color=white)](https://github.com/delta-io/delta/stargazers)  
+  Open-source storage framework enabling Lakehouse architectures with ACID transactions.
 
+- **[bentoml/BentoML](https://github.com/bentoml/BentoML)** [![GitHub stars](https://img.shields.io/github/stars/bentoml/BentoML?style=social&color=white)](https://github.com/bentoml/BentoML/stargazers)  
+  Open-source model packaging and serving framework for building and shipping production AI inference services.
 
+- **[flyteorg/flyte](https://github.com/flyteorg/flyte)** [![GitHub stars](https://img.shields.io/github/stars/flyteorg/flyte?style=social&color=white)](https://github.com/flyteorg/flyte/stargazers)  
+  Kubernetes-native workflow automation platform for mission-critical data and ML pipelines.
 
-### Distributed Data & AI Compute Engines
+- **[kserve/kserve](https://github.com/kserve/kserve)** [![GitHub stars](https://img.shields.io/github/stars/kserve/kserve?style=social&color=white)](https://github.com/kserve/kserve/stargazers)  
+  Standardized serverless ML inference platform on Kubernetes supporting autoscaling and canary rollouts.
 
+- **[knative/serving](https://github.com/knative/serving)** [![GitHub stars](https://img.shields.io/github/stars/knative/serving?style=social&color=white)](https://github.com/knative/serving/stargazers)  
+  Kubernetes-based serverless container platform with scale-to-zero and request-driven autoscaling.
 
+- **[cri-o/cri-o](https://github.com/cri-o/cri-o)** [![GitHub stars](https://img.shields.io/github/stars/cri-o/cri-o?style=social&color=white)](https://github.com/cri-o/cri-o/stargazers)  
+  Lightweight, OCI-compliant container runtime specifically built for Kubernetes.
 
-- **[ray-project/ray](https://github.com/ray-project/ray)** + **[ray-project/kuberay](https://github.com/ray-project/kuberay)**  
+- **[kubeflow/spark-operator](https://github.com/kubeflow/spark-operator)** [![GitHub stars](https://img.shields.io/github/stars/kubeflow/spark-operator?style=social&color=white)](https://github.com/kubeflow/spark-operator/stargazers)  
+  Kubernetes operator for managing the lifecycle of Apache Spark applications declaratively.
 
-  Unified framework for scaling Python and AI workloads. KubeRay is the official Kubernetes operator for running Ray clusters, jobs, and services. Primary open-source alternative to Anyscale.
+- **[ray-project/kuberay](https://github.com/ray-project/kuberay)** [![GitHub stars](https://img.shields.io/github/stars/ray-project/kuberay?style=social&color=white)](https://github.com/ray-project/kuberay/stargazers)  
+  Kubernetes operator to simplify deploying and managing Ray clusters, jobs, and services.
 
-
-
-- **[apache/spark](https://github.com/apache/spark)** + Spark on Kubernetes Operator  
-
-  The classic distributed data processing engine. Native Kubernetes support + community operators make it a core building block for containerized data platforms (closest open equivalent to Databricks runtime components).
-
-
-
-- **[kserve/kserve](https://github.com/kserve/kserve)**  
-
-  Kubernetes-native model serving platform (formerly KFServing). Supports multi-framework inference with autoscaling and canary rollouts.
-
-
-
-- **[bentoml/BentoML](https://github.com/bentoml/BentoML)**  
-
-  Open-source model packaging and serving framework. Build, ship, and run production-ready inference services (self-hosted or on any Kubernetes).
-
-
-
-- **[triton-inference-server/server](https://github.com/triton-inference-server/server)** (NVIDIA Triton)  
-
-  High-performance open-source inference server supporting multiple frameworks, dynamic batching, and GPU optimization.
-
-
-
-### Serverless & Sandbox-style Container Platforms
-
-
-
-- **Knative** ([knative/serving](https://github.com/knative/serving))  
-
-  Kubernetes-based platform for serverless containers (scale-to-zero, request-driven). Strong open-source alternative pattern to Cloud Run / Modal-style workloads.
-
-
-
-- **Firecracker-related projects** (e.g. community Firecracker microVM platforms)  
-
-  Lightweight virtual machines used by many modern serverless and sandbox runtimes.
-
-
-
-### Full Data Platforms on Kubernetes
-
-
-
-- **[stackabletech/stackable-operator](https://github.com/stackabletech)** (Stackable Data Platform)  
-
-  Open-source data platform that runs Apache Spark, Kafka, Trino, Airflow, and more on Kubernetes with consistent operators and security.
-
-
-
-- **Apache Airflow**, **Dagster**, **Prefect**, **Flyte**, **Argo Workflows**  
-
-  Leading open-source orchestrators that natively support containerized tasks and Kubernetes executors — essential for production data pipelines.
-
-
-
-### Secure & Minimal Container Images
-
-
-
-- Google Distroless images, Alpine-based images, and community hardened image projects  
-
-  Lightweight, low-attack-surface base images commonly used as open-source alternatives or complements to commercial hardened catalogs (Chainguard-style).
-
-
-
-- **Docker Official Images** and community-maintained secure base images  
-
-  Widely used, transparent, and auditable foundations for data runtimes.
-
-
-
-### Other Notable Projects
-
-
-
-- **KubeFlow**, **MLflow**, **Kubeflow Training Operator**, and related ML-on-Kubernetes tools  
-
-- **MinIO**, **Apache Iceberg**, **Delta Lake** (open table formats) often paired with containerized Spark/Ray runtimes  
-
-- Community operators for Trino, Flink, Kafka, etc., that turn Kubernetes into a full data runtime
-
-
-
-> **Tip**:  
-
-> - For a Databricks-like experience → Kubernetes + Spark Operator + Iceberg/Delta + Ray (via KubeRay).  
-
-> - For Anyscale-like distributed Python/AI → Ray + KubeRay.  
-
-> - For Modal / Cloud Run style serverless → Knative or pure Kubernetes Jobs + scale-to-zero patterns.  
-
-> - For secure base images → Distroless + your own rebuild pipeline or community hardened catalogs.
-
-
-
-## How to Contribute
-
-
-
-Contributions are welcome and encouraged!
-
-
-
-1. Fork the repository
-
-2. Add a new tool under the appropriate section (keep SaaS and Open-Source strictly separate)
-
-3. Use the same format: **Name** — short description + key features + license/link
-
-4. Prefer actively maintained projects with clear documentation and Kubernetes-native support
-
-5. Submit a Pull Request
-
-
-
-Please keep descriptions neutral and factual. Open-source and self-hostable projects are the primary focus of this list.
-
-
-
-## Disclaimer
-
-
-
-This is a community-curated list for informational and educational purposes only.  
-
-Inclusion does not constitute an endorsement.  
-
-
-
-Running production data workloads on open-source container platforms requires expertise in Kubernetes operations, security hardening, networking, storage, and monitoring. Always evaluate licenses, operational complexity, and total cost of ownership before migrating critical pipelines.
-
-
-
-Commercial platforms offer convenience, support, and integrated features; open-source stacks offer maximum control, portability, and cost flexibility.
-
-
+- **[okd-project/okd](https://github.com/okd-project/okd)** [![GitHub stars](https://img.shields.io/github/stars/okd-project/okd?style=social&color=white)](https://github.com/okd-project/okd/stargazers)  
+  Community distribution of Kubernetes that powers Red Hat OpenShift.
 
 ---
 
+## 💡 Architecture Recipes
 
+> **Quick Stack Recommendations:**
+> - 🏗️ **Databricks-like Lakehouse:** Kubernetes + Spark Operator + Apache Iceberg / Delta Lake + MinIO + Ray (via KubeRay)
+> - 🤖 **Anyscale-like Distributed Python/AI:** Ray + KubeRay + Triton / KServe
+> - ⚡ **Modal / Cloud Run Serverless:** Knative Serving or Kubernetes Jobs with KEDA scale-to-zero
+> - 🔒 **Hardened Container Supply Chain:** Google Distroless + automated rebuild & SBOM scanning pipelines
 
-**Made with ❤️ for the open-source data & cloud-native community**  
+---
 
-If this list helped you, please ⭐ the repo!
+## 🤝 How to Contribute
+
+Contributions are welcome and encouraged!
+
+1. Fork the repository
+2. Add a new tool under the appropriate section (keep SaaS and Open-Source strictly separate)
+3. Use the same format: **Name** + star badge (for open-source) — concise description
+4. Prefer actively maintained projects with clear documentation and Kubernetes-native support
+5. Submit a Pull Request
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Containerized-Data-Runtime&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Containerized-Data-Runtime&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for visiting **Awesome Containerized Data Runtime**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it to build your own stack
+- 📢 **Sharing** it with your data engineering & MLOps community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+---
+
+## ⚠️ Disclaimer
+
+This is a community-curated list for informational and educational purposes only. Inclusion does not constitute an endorsement. Running production data workloads on open-source container platforms requires expertise in Kubernetes operations, security hardening, networking, storage, and monitoring. Always evaluate licenses, operational complexity, and total cost of ownership before migrating critical pipelines.
