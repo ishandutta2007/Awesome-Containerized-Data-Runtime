@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Containerized-Data-Runtime/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Containerized-Data-Runtime?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Containerized-Data-Runtime/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Containerized-Data-Runtime?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Containerized-Data-Runtime/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Containerized-Data-Runtime?style=flat-square&color=blue" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -59,84 +59,84 @@ Commercial and managed containerized data, analytics, and AI compute platforms, 
 
 ## 🛠️ Open-Source GitHub Projects
 
-Open-source building blocks for containerized data, analytics, and AI runtimes — **sorted by GitHub stars (descending)**:
+Open-source building blocks for containerized data, analytics, and AI runtimes — **sorted by GitHub_Stars (descending)**:
 
-- **[kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)** [![GitHub stars](https://img.shields.io/github/stars/kubernetes/kubernetes?style=social&color=white)](https://github.com/kubernetes/kubernetes/stargazers)  
+- **[kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)** [![GitHub_Stars](https://img.shields.io/github/stars/kubernetes/kubernetes?style=social&color=white)](https://github.com/kubernetes/kubernetes/stargazers)  
   The de-facto open-source container orchestrator and foundation for modern containerized data platforms.
 
-- **[minio/minio](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
+- **[minio/minio](https://github.com/minio/minio)** [![GitHub_Stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
   High-performance, S3-compatible open-source object storage widely paired with containerized Spark, Trino, and AI/ML pipelines.
 
-- **[apache/airflow](https://github.com/apache/airflow)** [![GitHub stars](https://img.shields.io/github/stars/apache/airflow?style=social&color=white)](https://github.com/apache/airflow/stargazers)  
+- **[apache/airflow](https://github.com/apache/airflow)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/airflow?style=social&color=white)](https://github.com/apache/airflow/stargazers)  
   Leading open-source workflow orchestrator with native `KubernetesExecutor` and `KubernetesPodOperator` support.
 
-- **[apache/spark](https://github.com/apache/spark)** [![GitHub stars](https://img.shields.io/github/stars/apache/spark?style=social&color=white)](https://github.com/apache/spark/stargazers)  
+- **[apache/spark](https://github.com/apache/spark)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/spark?style=social&color=white)](https://github.com/apache/spark/stargazers)  
   Unified distributed data processing engine with native Kubernetes scheduler support.
 
-- **[ray-project/ray](https://github.com/ray-project/ray)** [![GitHub stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
+- **[ray-project/ray](https://github.com/ray-project/ray)** [![GitHub_Stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
   Unified framework for scaling AI, distributed Python, reinforcement learning, and data workloads.
 
-- **[firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker)** [![GitHub stars](https://img.shields.io/github/stars/firecracker-microvm/firecracker?style=social&color=white)](https://github.com/firecracker-microvm/firecracker/stargazers)  
+- **[firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker)** [![GitHub_Stars](https://img.shields.io/github/stars/firecracker-microvm/firecracker?style=social&color=white)](https://github.com/firecracker-microvm/firecracker/stargazers)  
   Secure, fast microVM virtualization technology powering modern serverless and sandbox container runtimes.
 
-- **[mlflow/mlflow](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
+- **[mlflow/mlflow](https://github.com/mlflow/mlflow)** [![GitHub_Stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Open-source platform for managing the end-to-end machine learning lifecycle, experiment tracking, and containerized model deployment.
 
-- **[apache/flink](https://github.com/apache/flink)** [![GitHub stars](https://img.shields.io/github/stars/apache/flink?style=social&color=white)](https://github.com/apache/flink/stargazers)  
+- **[apache/flink](https://github.com/apache/flink)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/flink?style=social&color=white)](https://github.com/apache/flink/stargazers)  
   Stateful stream and batch data processing engine with native Kubernetes integration.
 
-- **[PrefectHQ/prefect](https://github.com/PrefectHQ/prefect)** [![GitHub stars](https://img.shields.io/github/stars/PrefectHQ/prefect?style=social&color=white)](https://github.com/PrefectHQ/prefect/stargazers)  
+- **[PrefectHQ/prefect](https://github.com/PrefectHQ/prefect)** [![GitHub_Stars](https://img.shields.io/github/stars/PrefectHQ/prefect?style=social&color=white)](https://github.com/PrefectHQ/prefect/stargazers)  
   Modern Pythonic workflow orchestration engine with first-class Docker and Kubernetes workers.
 
-- **[GoogleContainerTools/distroless](https://github.com/GoogleContainerTools/distroless)** [![GitHub stars](https://img.shields.io/github/stars/GoogleContainerTools/distroless?style=social&color=white)](https://github.com/GoogleContainerTools/distroless/stargazers)  
+- **[GoogleContainerTools/distroless](https://github.com/GoogleContainerTools/distroless)** [![GitHub_Stars](https://img.shields.io/github/stars/GoogleContainerTools/distroless?style=social&color=white)](https://github.com/GoogleContainerTools/distroless/stargazers)  
   Minimal, language-focused container base images with a dramatically reduced attack surface.
 
-- **[containerd/containerd](https://github.com/containerd/containerd)** [![GitHub stars](https://img.shields.io/github/stars/containerd/containerd?style=social&color=white)](https://github.com/containerd/containerd/stargazers)  
+- **[containerd/containerd](https://github.com/containerd/containerd)** [![GitHub_Stars](https://img.shields.io/github/stars/containerd/containerd?style=social&color=white)](https://github.com/containerd/containerd/stargazers)  
   Industry-standard, CNCF-graduated container runtime used by Kubernetes.
 
-- **[argoproj/argo-workflows](https://github.com/argoproj/argo-workflows)** [![GitHub stars](https://img.shields.io/github/stars/argoproj/argo-workflows?style=social&color=white)](https://github.com/argoproj/argo-workflows/stargazers)  
+- **[argoproj/argo-workflows](https://github.com/argoproj/argo-workflows)** [![GitHub_Stars](https://img.shields.io/github/stars/argoproj/argo-workflows?style=social&color=white)](https://github.com/argoproj/argo-workflows/stargazers)  
   Container-native workflow engine for orchestrating parallel data and ML jobs on Kubernetes.
 
-- **[dagster-io/dagster](https://github.com/dagster-io/dagster)** [![GitHub stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers)  
+- **[dagster-io/dagster](https://github.com/dagster-io/dagster)** [![GitHub_Stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers)  
   Asset-oriented data orchestrator with native Kubernetes and Docker run launchers.
 
-- **[kubeflow/kubeflow](https://github.com/kubeflow/kubeflow)** [![GitHub stars](https://img.shields.io/github/stars/kubeflow/kubeflow?style=social&color=white)](https://github.com/kubeflow/kubeflow/stargazers)  
+- **[kubeflow/kubeflow](https://github.com/kubeflow/kubeflow)** [![GitHub_Stars](https://img.shields.io/github/stars/kubeflow/kubeflow?style=social&color=white)](https://github.com/kubeflow/kubeflow/stargazers)  
   Comprehensive machine learning toolkit for Kubernetes covering pipelines, notebooks, and distributed training.
 
-- **[trinodb/trino](https://github.com/trinodb/trino)** [![GitHub stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
+- **[trinodb/trino](https://github.com/trinodb/trino)** [![GitHub_Stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
   Fast distributed SQL query engine for big data analytics, commonly deployed on Kubernetes.
 
-- **[triton-inference-server/server](https://github.com/triton-inference-server/server)** [![GitHub stars](https://img.shields.io/github/stars/triton-inference-server/server?style=social&color=white)](https://github.com/triton-inference-server/server/stargazers)  
+- **[triton-inference-server/server](https://github.com/triton-inference-server/server)** [![GitHub_Stars](https://img.shields.io/github/stars/triton-inference-server/server?style=social&color=white)](https://github.com/triton-inference-server/server/stargazers)  
   NVIDIA Triton high-performance inference server supporting multi-framework models, dynamic batching, and GPU optimization.
 
-- **[apache/iceberg](https://github.com/apache/iceberg)** [![GitHub stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers)  
+- **[apache/iceberg](https://github.com/apache/iceberg)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers)  
   Open table format for huge analytic datasets, widely used with containerized Spark, Trino, and Flink.
 
-- **[delta-io/delta](https://github.com/delta-io/delta)** [![GitHub stars](https://img.shields.io/github/stars/delta-io/delta?style=social&color=white)](https://github.com/delta-io/delta/stargazers)  
+- **[delta-io/delta](https://github.com/delta-io/delta)** [![GitHub_Stars](https://img.shields.io/github/stars/delta-io/delta?style=social&color=white)](https://github.com/delta-io/delta/stargazers)  
   Open-source storage framework enabling Lakehouse architectures with ACID transactions.
 
-- **[bentoml/BentoML](https://github.com/bentoml/BentoML)** [![GitHub stars](https://img.shields.io/github/stars/bentoml/BentoML?style=social&color=white)](https://github.com/bentoml/BentoML/stargazers)  
+- **[bentoml/BentoML](https://github.com/bentoml/BentoML)** [![GitHub_Stars](https://img.shields.io/github/stars/bentoml/BentoML?style=social&color=white)](https://github.com/bentoml/BentoML/stargazers)  
   Open-source model packaging and serving framework for building and shipping production AI inference services.
 
-- **[flyteorg/flyte](https://github.com/flyteorg/flyte)** [![GitHub stars](https://img.shields.io/github/stars/flyteorg/flyte?style=social&color=white)](https://github.com/flyteorg/flyte/stargazers)  
+- **[flyteorg/flyte](https://github.com/flyteorg/flyte)** [![GitHub_Stars](https://img.shields.io/github/stars/flyteorg/flyte?style=social&color=white)](https://github.com/flyteorg/flyte/stargazers)  
   Kubernetes-native workflow automation platform for mission-critical data and ML pipelines.
 
-- **[kserve/kserve](https://github.com/kserve/kserve)** [![GitHub stars](https://img.shields.io/github/stars/kserve/kserve?style=social&color=white)](https://github.com/kserve/kserve/stargazers)  
+- **[kserve/kserve](https://github.com/kserve/kserve)** [![GitHub_Stars](https://img.shields.io/github/stars/kserve/kserve?style=social&color=white)](https://github.com/kserve/kserve/stargazers)  
   Standardized serverless ML inference platform on Kubernetes supporting autoscaling and canary rollouts.
 
-- **[knative/serving](https://github.com/knative/serving)** [![GitHub stars](https://img.shields.io/github/stars/knative/serving?style=social&color=white)](https://github.com/knative/serving/stargazers)  
+- **[knative/serving](https://github.com/knative/serving)** [![GitHub_Stars](https://img.shields.io/github/stars/knative/serving?style=social&color=white)](https://github.com/knative/serving/stargazers)  
   Kubernetes-based serverless container platform with scale-to-zero and request-driven autoscaling.
 
-- **[cri-o/cri-o](https://github.com/cri-o/cri-o)** [![GitHub stars](https://img.shields.io/github/stars/cri-o/cri-o?style=social&color=white)](https://github.com/cri-o/cri-o/stargazers)  
+- **[cri-o/cri-o](https://github.com/cri-o/cri-o)** [![GitHub_Stars](https://img.shields.io/github/stars/cri-o/cri-o?style=social&color=white)](https://github.com/cri-o/cri-o/stargazers)  
   Lightweight, OCI-compliant container runtime specifically built for Kubernetes.
 
-- **[kubeflow/spark-operator](https://github.com/kubeflow/spark-operator)** [![GitHub stars](https://img.shields.io/github/stars/kubeflow/spark-operator?style=social&color=white)](https://github.com/kubeflow/spark-operator/stargazers)  
+- **[kubeflow/spark-operator](https://github.com/kubeflow/spark-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/kubeflow/spark-operator?style=social&color=white)](https://github.com/kubeflow/spark-operator/stargazers)  
   Kubernetes operator for managing the lifecycle of Apache Spark applications declaratively.
 
-- **[ray-project/kuberay](https://github.com/ray-project/kuberay)** [![GitHub stars](https://img.shields.io/github/stars/ray-project/kuberay?style=social&color=white)](https://github.com/ray-project/kuberay/stargazers)  
+- **[ray-project/kuberay](https://github.com/ray-project/kuberay)** [![GitHub_Stars](https://img.shields.io/github/stars/ray-project/kuberay?style=social&color=white)](https://github.com/ray-project/kuberay/stargazers)  
   Kubernetes operator to simplify deploying and managing Ray clusters, jobs, and services.
 
-- **[okd-project/okd](https://github.com/okd-project/okd)** [![GitHub stars](https://img.shields.io/github/stars/okd-project/okd?style=social&color=white)](https://github.com/okd-project/okd/stargazers)  
+- **[okd-project/okd](https://github.com/okd-project/okd)** [![GitHub_Stars](https://img.shields.io/github/stars/okd-project/okd?style=social&color=white)](https://github.com/okd-project/okd/stargazers)  
   Community distribution of Kubernetes that powers Red Hat OpenShift.
 
 ---
@@ -157,7 +157,7 @@ Contributions are welcome and encouraged!
 
 1. Fork the repository
 2. Add a new tool under the appropriate section (keep SaaS and Open-Source strictly separate)
-3. Use the same format: **Name** + star badge (for open-source) — concise description
+3. Use the same format: **Name** + Stars_Badge (for open-source) — concise description
 4. Prefer actively maintained projects with clear documentation and Kubernetes-native support
 5. Submit a Pull Request
 
